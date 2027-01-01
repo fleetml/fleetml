@@ -44,7 +44,7 @@ jobs:
       - name: Vet
         run: go vet -tags integration,e2e,clitest ./...
       - name: Lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.12.1
       - name: Test (unit and integration, race detector)
